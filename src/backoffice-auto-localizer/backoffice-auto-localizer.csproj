@@ -19,6 +19,7 @@
 				<Version>17.0.0</Version>
 				<Title>Backoffice Auto Localizer</Title>
 				<Authors>Lantzify</Authors>
+				<PackageIcon>logo.png</PackageIcon>
 				<PackageLicenseExpression>MIT</PackageLicenseExpression>
 				<PackageProjectUrl>https://github.com/Lantzify/backoffice-auto-localizer</PackageProjectUrl>
 				<RepositoryUrl>https://github.com/Lantzify/backoffice-auto-localizer</RepositoryUrl>
@@ -37,7 +38,11 @@
 		</PropertyGroup>
 
 		<ItemGroup>
-			<None Include="..\..\umbraco-marketplace-readme.md" Pack="true" PackagePath="\" />
+				<None Include="..\..\umbraco-marketplace-readme.md" Pack="true" PackagePath="\" />
+				<None Include="..\..\assets\logo.png">
+						<Pack>True</Pack>
+						<PackagePath></PackagePath>
+				</None>
 		</ItemGroup>
 
 </Project>
